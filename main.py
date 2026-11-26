@@ -1,6 +1,7 @@
 """Entry for make.fun: Warning Label for Humans: One Line, Big Laugh.
 
-The safety warning that should ship printed on every human being.
+The safety warning that should ship printed on every human being,
+worded like a real label and recognised by anyone who has showered.
 """
 import os
 
